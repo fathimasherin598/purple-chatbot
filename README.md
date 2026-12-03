@@ -21,4 +21,4 @@ JSON – Storing cosmetic knowledge and text chunks.
 
 To develop an intelligent beauty assistant that makes cosmetic information easily accessible through AI-powered conversations.
 
-Purple – Your Personal AI Beauty Assistant! 💜
+Purple – Your Personal AI Beauty Assistant.
